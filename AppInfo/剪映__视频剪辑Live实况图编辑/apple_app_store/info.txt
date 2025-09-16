@@ -1,0 +1,4 @@
+originalUrl: https://apps.apple.com/cn/app/%E5%89%AA%E6%98%A0-%E8%A7%86%E9%A2%91%E5%89%AA%E8%BE%91-live%E5%AE%9E%E5%86%B5%E5%9B%BE%E7%BC%96%E8%BE%91/id1458072671?uo=4
+productName: 剪映 — 视频剪辑&Live实况图编辑
+averageRating: 4.9
+userRatingCount: 19702488

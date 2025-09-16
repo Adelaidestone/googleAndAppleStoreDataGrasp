@@ -1,0 +1,5 @@
+originalUrl: https://play.google.com/store/apps/details?id=ai.aiart.aiartgenerator.creart
+productName: AI Image Generator - CreArt
+averageRating: 4.3
+userRatingCount: 84000.0
+downloadCounts: 1000000.0

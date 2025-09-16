@@ -1,0 +1,5 @@
+originalUrl: https://play.google.com/store/apps/details?id=ai.chat.app
+productName: Chatbot - AI Smart Assistant
+averageRating: 4.6
+userRatingCount: 132000.0
+downloadCounts: 5000000.0

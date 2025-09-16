@@ -1,0 +1,4 @@
+originalUrl: https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6-ai%E6%99%BA%E8%83%BD%E6%90%9C%E7%B4%A2/id382201985?uo=4
+productName: 百度-AI智能搜索
+averageRating: 4.6
+userRatingCount: 7806688

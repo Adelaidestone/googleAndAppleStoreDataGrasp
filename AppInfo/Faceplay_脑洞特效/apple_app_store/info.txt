@@ -1,0 +1,4 @@
+originalUrl: https://apps.apple.com/cn/app/faceplay%E7%A7%80%E8%84%B8-%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8D%A2%E8%84%B8-%E7%85%A7%E7%89%87%E8%B7%B3%E8%88%9E/id1559859897?uo=4
+productName: Faceplay: 脑洞特效
+averageRating: 4.8
+userRatingCount: 252145

@@ -1,0 +1,5 @@
+originalUrl: https://play.google.com/store/apps/details?id=ai.chat.gpt.app
+productName: AI Chat - AI Chatbot Assistant
+averageRating: 4.6
+userRatingCount: 99200.0
+downloadCounts: 1000000.0

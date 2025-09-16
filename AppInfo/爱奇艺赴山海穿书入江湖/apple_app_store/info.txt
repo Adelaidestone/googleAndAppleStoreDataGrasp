@@ -1,0 +1,4 @@
+originalUrl: https://apps.apple.com/cn/app/%E7%88%B1%E5%A5%87%E8%89%BA-%E7%94%9F%E4%B8%87%E7%89%A9-%E5%AE%B6%E5%AE%B6%E6%9C%89%E6%88%8F/id393765873?uo=4
+productName: 爱奇艺-《赴山海》穿书入江湖
+averageRating: 4.7
+userRatingCount: 25815615

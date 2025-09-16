@@ -1,0 +1,5 @@
+originalUrl: https://play.google.com/store/apps/details?id=ai.chat.gpt.bot
+productName: ChatOn - AI Chat Bot Assistant
+averageRating: 4.5
+userRatingCount: 380000.0
+downloadCounts: 10000000.0

@@ -1,0 +1,5 @@
+originalUrl: https://play.google.com/store/apps/details?id=ai.blush
+productName: Blush: AI Dating Simulator
+averageRating: 4.2
+userRatingCount: 8040.0
+downloadCounts: 500000.0

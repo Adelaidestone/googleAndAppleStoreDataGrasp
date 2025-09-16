@@ -1,0 +1,4 @@
+originalUrl: https://apps.apple.com/cn/app/%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80/id416048305?uo=4
+productName: 美图秀秀
+averageRating: 4.9
+userRatingCount: 11515106

@@ -1,0 +1,4 @@
+originalUrl: https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3/id1142110895?uo=4
+productName: 抖音
+averageRating: 4.9
+userRatingCount: 51841796

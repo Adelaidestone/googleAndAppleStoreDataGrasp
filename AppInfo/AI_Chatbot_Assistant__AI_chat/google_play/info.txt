@@ -1,0 +1,5 @@
+originalUrl: https://play.google.com/store/apps/details?id=ai.assistant.ask.chatbot.generator
+productName: AI Chatbot Assistant - AI chat
+averageRating: 4.7
+userRatingCount: 1880.0
+downloadCounts: 50000.0

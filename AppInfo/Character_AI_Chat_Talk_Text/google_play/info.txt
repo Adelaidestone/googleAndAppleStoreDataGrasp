@@ -1,0 +1,5 @@
+originalUrl: https://play.google.com/store/apps/details?id=ai.character.app
+productName: Character AI: Chat, Talk, Text
+averageRating: 3.9
+userRatingCount: 1820000.0
+downloadCounts: 10000000.0
